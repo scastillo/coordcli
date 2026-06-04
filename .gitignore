@@ -1,0 +1,28 @@
+# Binaries
+/coord
+/coord-cli
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test/coverage
+*.test
+*.out
+coverage.txt
+
+# Editor / OS cruft
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Local secrets and runtime state — NEVER commit credentials or tokens
+.env
+.env.*
+!.env.example
+/tmp/
+.coord_token
+
+# HAR captures (may contain auth tokens — never commit)
+*.har
